@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<header class="py-5 bg-primary text-white text-center">
+    <div class="container">
+        <h1 class="display-4">Inicio</h1>
+        <p class="lead">Algunos datos sobre mí</p>
+    </div>
+</header>
+
+<main class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Feature One</h5>
+                    <p class="card-text">Brief description of a key feature or capability.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Feature Two</h5>
+                    <p class="card-text">Another description that clarifies your value proposition.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Feature Three</h5>
+                    <p class="card-text">Highlight additional functionality or benefits.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+{% endblock %}
